@@ -64,7 +64,7 @@ se puder, com um print.
 - **Lohan / Evil Darkness:** tradução parcial de 2002, consultada como
   comparação.
 
-Quer traduzir o jogo para outra língua? As [notas técnicas](docs/TECNICO.md)
+Quer traduzir o jogo para outra língua? As [notas técnicas](docs/TECNICO.md), em inglês,
 explicam o motor de texto, os códigos de controle, a compressão dos
 gráficos, os menus que são imagem e os endereços de RAM.
 
@@ -86,4 +86,5 @@ Monsters (USA, Europe) (SGB Enhanced)* (CRC32 `E56C35B1`). Made with AI
 assistance (Claude for reverse engineering, tools and review; DeepSeek for
 draft translation and Japanese comparison; Kimi for a scan of leftover
 English) under human direction and review; the game has not been beaten
-with the patch yet. No game data is included.
+with the patch yet. No game data is included. Want to translate the game into
+another language? See the [technical notes](docs/TECNICO.md).
