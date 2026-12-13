@@ -40,9 +40,7 @@
                     Monsters: Terry no Wonderland)
   Plataforma ...... Game Boy Color (também roda no Game Boy; recursos de
                     Super Game Boy)
-  Desenvolvedora .. a confirmar
   Publicadora ..... Enix; Eidos Interactive na versão americana
-  Lançamento ...... a confirmar
   Gênero .......... RPG de captura e união de monstros
   Versão base ..... Dragon Warrior Monsters (USA, Europe) (SGB Enhanced)
 
@@ -297,7 +295,7 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
-  v1.0 (12/12/2026)
+  v1.0 (13/12/2026)
     - Primeira versão pública. Todo o texto do jogo traduzido, menos os
       créditos finais; texto comparado com o original japonês; correções
       do teste fechado (beta 1).

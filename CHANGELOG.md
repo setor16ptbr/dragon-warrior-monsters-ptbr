@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## v1.0 (12/12/2026)
+## v1.0 (13/12/2026)
 
 - Primeira versão pública.
 - Todo o texto do jogo traduzido (diálogos, menus, itens, golpes e magias,
