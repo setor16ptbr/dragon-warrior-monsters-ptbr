@@ -116,9 +116,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      CRC32 : 55C81CE3
-      MD5   : e09bab7590d886ed0d2f75f6021058e5
-      SHA-1 : 918ad0fa5875cea77534b13b261f2751b862d4f2
+      CRC32 : 9993228A
+      MD5   : 16a495556f6dc4f89bb368434e157dba
+      SHA-1 : c7edae0c582abaff49c81428f98b794b1f5a9a5c
 
   Abra a ROM no emulador. A tela-título deve mostrar o logo DRAGON QUEST
   MONSTERS e, embaixo, "PT-BR" e "TRADUÇÃO: SETOR 16".
@@ -186,7 +186,7 @@
 
     - Tela-título: CONTINUAR, NOVO JOGO, MODO VS, UNIR.
     - Pausa: INFO, ITEM, HABI, CONF; ficha do monstro com ATQ, DEF, AGI,
-      INT, SEL, PROX NV, MESTRE, família e PAI/MAE.
+      INT, SEL, PRÓX NV, MESTRE, família e PAI/MÃE.
     - Batalha: LUTAR, ITEM, PLANO, FUGA; alvo QUEM, NÓS, ELES; SELECT num
       portão mostra CAMPO.
     - Lojas: COMP, VEND, SAIR. Avaliadora: AVAL, BÊNÇÃO, SAIR. Criador:
@@ -198,9 +198,6 @@
 ================================================================================
 
   - Os créditos finais estão em inglês (decisão do projeto).
-  - Duas janelas ficaram sem til, por falta de espaço para a letra: a
-    confirmação de nome do monstro (SIM/NAO) e a ficha com os pais
-    (PAI/MAE).
   - As caixas de diálogo têm 18 colunas e 2 linhas, e os nomes têm até 9
     letras; algumas frases são mais enxutas que as do inglês. Uma mensagem
     com um nome de monstro muito longo pode ficar cortada.

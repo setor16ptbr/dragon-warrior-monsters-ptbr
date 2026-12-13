@@ -151,7 +151,8 @@ A tabela do Data Crystal é igual a esta.
   - Minúsculas a, e, o, u: acento nas linhas 0 e 1, linha 2 vazia, letra inteira nas linhas 3 a 7. Com o acento
     encostado na letra, o "ó" lia como "ú".
   - Maiúsculas: acento nas linhas 0 e 1 e corpo de 6 linhas (2 a 7), uma linha mais baixo que as outras
-    maiúsculas. Com corpo de 5 linhas elas liam como minúsculas.
+    maiúsculas. Com corpo de 5 linhas elas liam como minúsculas. O agudo e o grave das maiúsculas têm 3 pixels,
+    como o agudo das minúsculas; com 2 pixels o Á lia como A.
 - As contrações (66 a 71) podem ser abandonadas numa tradução que não as use.
 
 ### Outras fontes
@@ -254,7 +255,10 @@ tile livre do conjunto da tela.
 - 2E:17 e 2E:18: criador.
 - 2E:19: avaliadora.
 - Pausa, status e plano de batalha usam um conjunto do banco 07 carregado de 2E:0D. Nesta tradução ele foi
-  trocado por um conjunto novo: as cargas `11 0D 2E` passaram a apontar para outro bloco.
+  trocado por um conjunto novo: as cargas `11 0D 2E` passaram a apontar para outro bloco. O conjunto não tinha
+  espaço para tudo: o I das linhas do banco 07 passou a vir do 2E:0 (D4, que já desenha I desde a troca do YES
+  por SIM), e os tiles liberados receberam Ã e Ó inteiros (acento nas linhas 0 e 1, letra nas linhas 2 a 7, como
+  na fonte do diálogo). Daí saem MÃE, PRÓX NV e os NÃO do banco 07.
 - Os slots com kana não são usados pelo inglês e servem de lugar para letras novas.
 - Regiões dinâmicas, que não podem receber letra fixa:
   - lista QUEM da fazenda, em 80 a 8F;
@@ -284,7 +288,9 @@ O mesmo menu aparece em vários bancos. É preciso traduzir todas as cópias, se
     - `a8 a7` na loja;
     - `a8 a9` na tela de levar o monstro depois da luta (banco 18, bloco 3F:3);
     - `e5 e6` no diálogo (banco 56, bloco 56:10 de 2 tiles, carregado em 8E50 por `11 0a 56 21 50 8e` em 56:48A1);
-    - `31 32` na confirmação de nome, que usa a fonte do texto nos ids 00 a 65.
+    - `31 32` na confirmação da tela de dar nome ao monstro (bancos 09, 0A e 12; janela 09:6EB0, desenhada em
+      09:6775). A tela (09:617D) carrega 2E:1E em 9000 (ids = códigos da fonte), 2E:1F em 8800 e 2E:20 em 8A00.
+      Apontando a carga 09:61E2 para uma cópia do 2E:1F com Ã no id 81 (e Ê no 83), o NÃO vira `e0 31 81 32`.
   - Recrutamento (levar o monstro ou mandá-lo à fazenda, bancos 50 e 51): a janela `e0 9d 9e e0` usa o bloco 51:12
     (U, N, O), carregado em 89C0 por `21 c0 89 11 12 51 cd 77 15`.
   - Tutorial de batalha (banco 59, janela 59:5F1C): usa o layout japonês はい/いいえ (`e0 d4 e0 d5` / `e0 d5 d5 d6`),
@@ -338,8 +344,8 @@ Encontrado varrendo a ROM inteira atrás de sequências de letras fora das 4.968
 - **Banco 55:** as letras do menu de batalha (seção 7).
 - **Banco 14** (0505A2 a 05076A): rótulos de 4 letras de 8 em 8 bytes. Parecem nomes internos de gráficos; a
   confirmar se aparecem na tela.
-- **Grade de nome:** usa a fonte do texto nos ids 00 a 65, copiada por uma rotina ainda não encontrada. Não há slot
-  conhecido para letras acentuadas ali.
+- **Grade de nome:** a tela de dar nome ao monstro (09:617D, com cópias nos bancos 0A e 12) carrega 2E:1E em 9000,
+  com ids iguais aos códigos da fonte, além de 2E:1F em 8800 e 2E:20 em 8A00 (ver SIM/NÃO na seção 7).
 
 ## 9. Espaço livre e realocação
 
