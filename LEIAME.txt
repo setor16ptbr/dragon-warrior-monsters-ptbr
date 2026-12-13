@@ -237,6 +237,9 @@
   - O patch é um IPS comum; o checksum do cabeçalho da ROM foi
     recalculado.
 
+  As notas técnicas completas, para quem quiser traduzir o jogo para outra
+  língua, estão no arquivo docs/TECNICO.md do repositório do projeto.
+
 ================================================================================
  8. USO DE INTELIGÊNCIA ARTIFICIAL
 ================================================================================
@@ -291,9 +294,6 @@
 
   AGRADECIMENTOS
 
-    Colaboradores do Data Crystal ......... mapa da memória e tabela de
-                                            caracteres
-    Equipes do PyBoy e do Gambatte ........ emuladores usados nos testes
     Enix .................................. pelo jogo
 
 ================================================================================

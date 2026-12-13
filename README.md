@@ -63,8 +63,10 @@ se puder, com um print.
 - **Setor 16:** direção do projeto, revisão, adaptação e testes.
 - **Lohan / Evil Darkness:** tradução parcial de 2002, consultada como
   comparação.
-- Agradecimentos: colaboradores do Data Crystal, equipes do PyBoy e do
-  Gambatte.
+
+Quer traduzir o jogo para outra língua? As [notas técnicas](docs/TECNICO.md)
+explicam o motor de texto, os códigos de controle, a compressão dos
+gráficos, os menus que são imagem e os endereços de RAM.
 
 O conteúdo próprio deste repositório está sob a [licença MIT](LICENSE).
 Dragon Warrior Monsters e todo o seu conteúdo pertencem aos seus donos
