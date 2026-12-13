@@ -1,0 +1,324 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                           DRAGON WARRIOR MONSTERS
+                    tradução para o português do Brasil
+                              versão 1.0
+                         12 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Dragon Warrior Monsters (japonês: Dragon Quest
+                    Monsters: Terry no Wonderland)
+  Plataforma ...... Game Boy Color (também roda no Game Boy; recursos de
+                    Super Game Boy)
+  Desenvolvedora .. a confirmar
+  Publicadora ..... Enix; Eidos Interactive na versão americana
+  Lançamento ...... a confirmar
+  Gênero .......... RPG de captura e união de monstros
+  Versão base ..... Dragon Warrior Monsters (USA, Europe) (SGB Enhanced)
+
+  Terry é um garoto cuja irmã, Milayou, é levada para outro mundo. Para
+  trazê-la de volta, ele vira mestre de monstros do reino de GreatTree:
+  captura monstros nos portões, une os seus para criar outros mais fortes e
+  luta no Torneio da Noite Estrelada.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo foi traduzido:
+
+    - diálogos de todas as áreas, cenas e eventos;
+    - menus, itens, golpes e magias, personalidades, descrições e todas as
+      mensagens de batalha;
+    - os menus que são imagem: tela-título (CONTINUAR, NOVO JOGO, MODO VS,
+      UNIR), menu de pausa (INFO, ITEM, HABI, CONF e o DIÁRIO), batalha
+      (LUTAR, ITEM, PLANO, FUGA e a escolha de alvo), fazenda, lojas
+      (COMP, VEND, SAIR), avaliadora, criador, cofre, lista de portões e as
+      janelas de SIM/NÃO;
+    - a abertura e a tela-título: "LICENCIADO PELA NINTENDO", o logo e o
+      crédito "PT-BR / TRADUÇÃO: SETOR 16".
+
+  A fonte do jogo não tinha acentos. Ela ganhou á à â ã é ê í ó ô õ ú ç e
+  as maiúsculas acentuadas, e o símbolo $ para a moeda.
+
+  O texto foi comparado com o original japonês (Dragon Quest Monsters:
+  Terry no Wonderland). Onde o inglês muda o sentido, corta ou inventa,
+  seguimos o japonês (seção 5.2).
+
+  A tradução foi feita com ajuda de IA e revisada por uma pessoa; a seção 8
+  explica quem fez o quê.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM americana (que também é a europeia, em inglês):
+
+    Dragon Warrior Monsters (USA, Europe) (SGB Enhanced)
+    Arquivo .gbc, 2.097.152 bytes (2 MiB), sem cabeçalho extra
+      CRC32 : E56C35B1
+      MD5   : 1ca6579359f21d8e27b446f865bf6b83
+      SHA-1 : 728e458d4b13cdc8a0026dc28c5a14f1d72d9da4
+
+  Confira o seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o CRC32 for outro, o patch não vai funcionar: arrume uma ROM certa.
+
+  A versão japonesa NÃO serve. Se a ROM estiver em .zip ou .7z, extraia o
+  .gbc antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo: Dragon Warrior Monsters (USA, Europe) [PT-BR v1.0] (Setor 16).ips
+
+  O IPS grava em cima do arquivo em alguns programas. Faça uma cópia da ROM
+  original antes.
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .ips em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - No Windows: Lunar IPS. Clique em "Apply IPS Patch", escolha o .ips e
+      depois a cópia da ROM.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .ips, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      CRC32 : 55C81CE3
+      MD5   : e09bab7590d886ed0d2f75f6021058e5
+      SHA-1 : 918ad0fa5875cea77534b13b261f2751b862d4f2
+
+  Abra a ROM no emulador. A tela-título deve mostrar o logo DRAGON QUEST
+  MONSTERS e, embaixo, "PT-BR" e "TRADUÇÃO: SETOR 16".
+
+  Saves: o patch não foi testado com saves (.sav/.srm) feitos na versão em
+  inglês. Se for continuar um jogo, faça uma cópia do save antes. Não
+  carregue save states (estados salvos do emulador) feitos em outra versão
+  da ROM.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - Seguimos o japonês sempre que ele diverge do inglês de modo que muda o
+      sentido. Adaptar só quando a piada ou a referência não existiria em
+      português. As adaptações foram decididas por uma pessoa, com as
+      opções e o original ao lado.
+    - Os nomes dos monstros ficam em inglês, como na versão americana
+      (Slime, DrakSlime, Dracky, Golem...). Nomes de personagens e de
+      lugares próprios também (Terry, Milayou, Watabou, GreatTree).
+    - "Breeding" virou UNIR: os monstros se unem, e o resultado é uma
+      união (nunca "cruzar" nem "procriar").
+    - Golpes, magias, itens e personalidades foram traduzidos e cabem em 9
+      letras, então alguns ficaram abreviados. As magias sobem de grau pelo
+      mesmo radical (Chama, Chamão, Chamaço). Cajados são Vara + elemento e
+      sementes são Grão + atributo.
+    - A moeda aparece com $ antes do número ($20). As siglas HP, MP, Lv e
+      Ex ficaram como no original.
+
+  5.2 Onde seguimos o japonês (exemplos)
+
+    - Os lotes de diálogo foram comparados com o japonês por um revisor
+      que não via o inglês, para pegar frases trocadas, cortadas ou
+      inventadas na versão americana.
+    - Na cena da rainha com a medalha, as três falas do japonês voltaram
+      ao lugar.
+    - まかいのおう, que o inglês chama de "King of Evil", é o "Rei do Mundo
+      Demoníaco", como no japonês.
+    - Os portões e as salas têm nomes fixos em todo o texto: Câmara do
+      Portão dos Viajantes, Sala do Aldeão e do Talismã, Sala do Espelho,
+      Sala do Início, Sala da Paz e da Bravura, Sala da Força e da Fúria,
+      entre outras.
+
+  5.3 Adaptações (original -> tradução)
+
+    Medal Man -> Sr. Medalha.
+    Logo e nome na tela-título: DRAGON WARRIOR MONSTERS -> DRAGON QUEST
+        MONSTERS, com o logo da abertura japonesa e o selo MONSTERS da
+        versão americana. O copyright ficou "©2000 - 2026 ARMOR PROJECT".
+    Jan-ken do japonês -> "Jo... Ken... Pô!".
+    "Rice ball" -> "Fale português: bolinho de arroz!"; "Sunny Side Egg" ->
+        ovo estrelado.
+    Trocadilhos do japonês refeitos em português: "O BigRoost está
+        fervendo!", "Yeti-ti-ti-ti!", as risadas do MadCat.
+    Falas arrastadas em sílabas ("Vo-cê é for-te!!") e o tique do Golem,
+        que vira "tá?".
+    Sotaques leves para dar voz própria: o caipira ("uai", "sô"), o
+        comerciante que chama todo mundo de "chefe", a criança que diz
+        "tio", os idosos.
+    ぱふぱふ -> "puf puf".
+
+  5.4 Interface
+
+    - Tela-título: CONTINUAR, NOVO JOGO, MODO VS, UNIR.
+    - Pausa: INFO, ITEM, HABI, CONF; ficha do monstro com ATQ, DEF, AGI,
+      INT, SEL, PROX NV, MESTRE, família e PAI/MAE.
+    - Batalha: LUTAR, ITEM, PLANO, FUGA; alvo QUEM, NÓS, ELES; SELECT num
+      portão mostra CAMPO.
+    - Lojas: COMP, VEND, SAIR. Avaliadora: AVAL, BÊNÇÃO, SAIR. Criador:
+      UNIR, CHOCA, SAIR. Fazenda: DEIXAR, BUSCAR, VER, SOLTAR, DORMIR,
+      SAIR.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - Os créditos finais estão em inglês (decisão do projeto).
+  - Duas janelas ficaram sem til, por falta de espaço para a letra: a
+    confirmação de nome do monstro (SIM/NAO) e a ficha com os pais
+    (PAI/MAE).
+  - As caixas de diálogo têm 18 colunas e 2 linhas, e os nomes têm até 9
+    letras; algumas frases são mais enxutas que as do inglês. Uma mensagem
+    com um nome de monstro muito longo pode ficar cortada.
+  - As telas que só abrem com o cabo link (modo VS e união por cabo) foram
+    traduzidas, mas não testadas.
+  - O jogo ainda não foi zerado com a tradução. (Ver seção 8.)
+
+  Testado no Miyoo Mini Plus (RetroArch, núcleo Gambatte), em modo Game
+  Boy Color. Não foi testado em console real, no Game Boy clássico, no
+  Super Game Boy nem em outros emuladores. Se você testar, conte como foi.
+
+  Achou um erro, um texto cortado ou um travamento? Mande:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o save state do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  Para quem gosta de saber como foi feito:
+
+  - O texto foi extraído das tabelas de ponteiros da ROM americana e
+    reinserido com ponteiros recalculados. O que não coube no banco
+    original foi para bancos livres da ROM.
+  - Uma reconstrução sem nenhuma mudança sai idêntica byte a byte à ROM
+    original.
+  - Fonte de 8x8 ampliada com as letras acentuadas e o $ em códigos que o
+    jogo não usava.
+  - Os menus que são imagem estão comprimidos na ROM; foram descomprimidos,
+    redesenhados com as letras do próprio jogo (e algumas desenhadas no
+    mesmo traço, como Ã, Ê e Ç) e comprimidos de novo no formato dele.
+  - O logo da tela-título vem da abertura japonesa, com o selo MONSTERS da
+    versão americana.
+  - O patch é um IPS comum; o checksum do cabeçalho da ROM foi
+    recalculado.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de modelos de IA, sob direção e revisão
+  humana. Para ser transparente com quem joga e com a cena, a divisão de
+  trabalho foi esta:
+
+  Claude (Anthropic)
+    - Engenharia reversa e ferramentas: extração e reinserção do texto,
+      fonte com acentos, menus gráficos, logo e tela-título, montagem e
+      conferência do patch.
+    - Harmonização dos termos entre os lotes, conferência de cada
+      apontamento dos revisores contra o japonês, correções e revisão.
+    - Propostas de adaptação, sempre com opções e o original ao lado, para
+      decisão humana.
+
+  DeepSeek
+    - Rascunho da tradução dos lotes de texto, com o inglês e o japonês
+      lado a lado e o glossário do projeto como regra.
+    - Comparação de cada lote com o japonês, sem ver o inglês, e segunda
+      opinião sobre os lotes. Cada apontamento foi conferido antes de ser
+      aplicado.
+
+  Kimi (pelo OpenCode)
+    - Varredura da ROM atrás de texto que ficou em inglês.
+
+  Revisão humana (Setor 16)
+    - Todas as decisões de adaptação e de nomes; revisão; testes no
+      aparelho, incluindo um teste fechado (beta 1) cujos problemas foram
+      levados de volta para correção.
+    - A revisão em jogo NÃO é total: o jogo ainda não foi zerado com a
+      tradução. É por isso que relatos de erro são tão bem-vindos
+      (seção 6).
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Setor 16 ..... direção do projeto, revisão, decisões de adaptação e de
+                   nomes, glossário e testes
+
+  REFERÊNCIA
+
+    Lohan / Evil Darkness ... tradução parcial de 2002 (v0.2), consultada
+                              como comparação. Não serviu de base para o
+                              texto desta versão, mas foi a primeira
+                              tentativa de pôr este jogo em português.
+                              Valeu!
+
+  AGRADECIMENTOS
+
+    Colaboradores do Data Crystal ......... mapa da memória e tabela de
+                                            caracteres
+    Equipes do PyBoy e do Gambatte ........ emuladores usados nos testes
+    Enix .................................. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v1.0 (12/12/2026)
+    - Primeira versão pública. Todo o texto do jogo traduzido, menos os
+      créditos finais; texto comparado com o original japonês; correções
+      do teste fechado (beta 1).
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a Square
+  Enix, a ARMOR PROJECT, a BIRD STUDIO, a Eidos ou a Nintendo. Dragon
+  Warrior, Dragon Quest e todo o conteúdo do jogo pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhum arquivo do jogo. Não pedimos nem
+  distribuímos ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
