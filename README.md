@@ -35,7 +35,7 @@ Você precisa da ROM **Dragon Warrior Monsters (USA, Europe) (SGB Enhanced)**:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.gbc`, 2.097.152 bytes) | `E56C35B1` | `728e458d4b13cdc8a0026dc28c5a14f1d72d9da4` |
-| Traduzida v1.0 | `9993228A` | `c7edae0c582abaff49c81428f98b794b1f5a9a5c` |
+| Traduzida v1.0 | `9289ABBA` | `7342206d1bd9c8381d4f753c8e0e9f5875048a4f` |
 
 Aplique o `.ips` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador), o Lunar IPS ou o Flips. O passo a passo está no LEIAME.

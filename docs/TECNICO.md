@@ -150,9 +150,12 @@ A tabela do Data Crystal é igual a esta.
 - Desenho dos acentos em 8x8:
   - Minúsculas a, e, o, u: acento nas linhas 0 e 1, linha 2 vazia, letra inteira nas linhas 3 a 7. Com o acento
     encostado na letra, o "ó" lia como "ú".
-  - Maiúsculas: acento nas linhas 0 e 1 e corpo de 6 linhas (2 a 7), uma linha mais baixo que as outras
-    maiúsculas. Com corpo de 5 linhas elas liam como minúsculas. O agudo e o grave das maiúsculas têm 3 pixels,
-    como o agudo das minúsculas; com 2 pixels o Á lia como A.
+  - Maiúsculas: acento nas linhas 0 e 1 e corpo de maiúscula com 5 linhas (2 a 6), com a base na linha 6, a mesma
+    das outras maiúsculas. Para caber, o corpo perde uma linha repetida (no A, uma das pernas; no E, I, O e U, um
+    trecho do meio) em vez de descer: com corpo de 6 linhas (2 a 7) a letra ficava uma linha abaixo das vizinhas.
+    O corpo é largo, de maiúscula, e não a letra estreita da fonte americana, para não ler como minúscula. O agudo
+    e o grave das maiúsculas têm 3 pixels, como o agudo das minúsculas; com 2 pixels o Á lia como A.
+  - Ç maiúsculo: C de 6 linhas (0 a 5) e cedilha nas linhas 6 e 7. O C não desce; só a cedilha passa da base.
 - As contrações (66 a 71) podem ser abandonadas numa tradução que não as use.
 
 ### Outras fontes
@@ -257,8 +260,8 @@ tile livre do conjunto da tela.
 - Pausa, status e plano de batalha usam um conjunto do banco 07 carregado de 2E:0D. Nesta tradução ele foi
   trocado por um conjunto novo: as cargas `11 0D 2E` passaram a apontar para outro bloco. O conjunto não tinha
   espaço para tudo: o I das linhas do banco 07 passou a vir do 2E:0 (D4, que já desenha I desde a troca do YES
-  por SIM), e os tiles liberados receberam Ã e Ó inteiros (acento nas linhas 0 e 1, letra nas linhas 2 a 7, como
-  na fonte do diálogo). Daí saem MÃE, PRÓX NV e os NÃO do banco 07.
+  por SIM), e os tiles liberados receberam Ã e Ó inteiros (acento nas linhas 0 e 1, corpo de 5 linhas na mesma
+  base das outras letras, como na fonte do diálogo). Daí saem MÃE, PRÓX NV e os NÃO do banco 07.
 - Os slots com kana não são usados pelo inglês e servem de lugar para letras novas.
 - Regiões dinâmicas, que não podem receber letra fixa:
   - lista QUEM da fazenda, em 80 a 8F;

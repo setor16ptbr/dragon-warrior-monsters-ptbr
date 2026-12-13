@@ -116,9 +116,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      CRC32 : 9993228A
-      MD5   : 16a495556f6dc4f89bb368434e157dba
-      SHA-1 : c7edae0c582abaff49c81428f98b794b1f5a9a5c
+      CRC32 : 9289ABBA
+      MD5   : 807dec883345690db2d4d5e437edb50a
+      SHA-1 : 7342206d1bd9c8381d4f753c8e0e9f5875048a4f
 
   Abra a ROM no emulador. A tela-título deve mostrar o logo DRAGON QUEST
   MONSTERS e, embaixo, "PT-BR" e "TRADUÇÃO: SETOR 16".
