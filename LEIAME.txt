@@ -13,7 +13,7 @@
 
                            DRAGON WARRIOR MONSTERS
                     tradução para o português do Brasil
-                              versão 1.0
+                              versão 1.1
                          12 de dezembro de 2026
 
 ================================================================================
@@ -99,7 +99,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Dragon Warrior Monsters (USA, Europe) [PT-BR v1.0] (Setor 16).ips
+  Arquivo: Dragon Warrior Monsters (USA, Europe) [PT-BR v1.1] (Setor 16).ips
 
   O IPS grava em cima do arquivo em alguns programas. Faça uma cópia da ROM
   original antes.
@@ -114,9 +114,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      CRC32 : 9289ABBA
-      MD5   : 807dec883345690db2d4d5e437edb50a
-      SHA-1 : 7342206d1bd9c8381d4f753c8e0e9f5875048a4f
+      CRC32 : 646C6C77
+      MD5   : a8e5252c0765171c807eb24364d09115
+      SHA-1 : 781ff361acbf2e4d47d789ad74843b88f1e3a8bd
 
   Abra a ROM no emulador. A tela-título deve mostrar o logo DRAGON QUEST
   MONSTERS e, embaixo, "PT-BR" e "TRADUÇÃO: SETOR 16".
@@ -294,6 +294,16 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.1 (18/12/2026)
+    - Nomes de golpes e magias revistos, tendo como guia a localização
+      oficial mais recente da série em inglês e o japonês para o sentido:
+      sem nomes abreviados, linhagens com o mesmo radical (Gelo, Gelão,
+      Gelaço), "Tudo" nas versões que atingem o grupo e famílias
+      padronizadas (Bafo, Dança, Corte). Lista completa no CHANGELOG do
+      repositório.
+    - Falas que citam golpes atualizadas com os nomes novos.
+    - Corrigido o nome do Esterk repetido na fala depois da batalha.
 
   v1.0 (13/12/2026)
     - Primeira versão pública. Todo o texto do jogo traduzido, menos os

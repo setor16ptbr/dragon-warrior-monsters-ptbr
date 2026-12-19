@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## v1.1 (em preparação)
+## v1.1 (18/12/2026)
 
 - Nomes de golpes e magias revistos, tendo como guia a localização oficial
   mais recente da série em inglês e o original japonês para o sentido:
