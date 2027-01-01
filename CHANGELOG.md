@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## v1.2 (31/12/2026)
+
+- Nomes das famílias de monstros padronizados em cinco textos:
+  - Fera, onde a estante da biblioteca dizia "Bestas" e a descrição do
+    CorteFera dizia "bestas";
+  - Pássaro, onde a estante dizia "Aves";
+  - inicial maiúscula em "família Demônio", "família Inseto" e "família
+    Planta", como no resto do jogo.
+- Slime continua sem tradução, porque é também o nome do monstro.
+
 ## v1.1 (18/12/2026)
 
 - Nomes de golpes e magias revistos, tendo como guia a localização oficial

@@ -13,8 +13,8 @@
 
                            DRAGON WARRIOR MONSTERS
                     tradução para o português do Brasil
-                              versão 1.1
-                         12 de dezembro de 2026
+                              versão 1.2
+                         31 de dezembro de 2026
 
 ================================================================================
  ÍNDICE
@@ -99,7 +99,7 @@
  4. COMO APLICAR O PATCH
 ================================================================================
 
-  Arquivo: Dragon Warrior Monsters (USA, Europe) [PT-BR v1.1] (Setor 16).ips
+  Arquivo: Dragon Warrior Monsters (USA, Europe) [PT-BR v1.2] (Setor 16).ips
 
   O IPS grava em cima do arquivo em alguns programas. Faça uma cópia da ROM
   original antes.
@@ -114,9 +114,9 @@
 
   Depois de aplicar, a ROM traduzida deve ter:
 
-      CRC32 : 646C6C77
-      MD5   : a8e5252c0765171c807eb24364d09115
-      SHA-1 : 781ff361acbf2e4d47d789ad74843b88f1e3a8bd
+      CRC32 : D06935A2
+      MD5   : f2e03b4ca8272b7215468f3e1a417492
+      SHA-1 : 1e63247de20666c645d3e27405cad6a7884018ed
 
   Abra a ROM no emulador. A tela-título deve mostrar o logo DRAGON QUEST
   MONSTERS e, embaixo, "PT-BR" e "TRADUÇÃO: SETOR 16".
@@ -139,6 +139,9 @@
     - Os nomes dos monstros ficam em inglês, como na versão americana
       (Slime, DrakSlime, Dracky, Golem...). Nomes de personagens e de
       lugares próprios também (Terry, Milayou, Watabou, GreatTree).
+    - As famílias de monstros são traduzidas: Dragão, Fera, Pássaro, Planta,
+      Inseto, Demônio, Zumbi e Material. Slime fica como está, porque é
+      também o nome do monstro.
     - "Breeding" virou UNIR: os monstros se unem, e o resultado é uma
       união (nunca "cruzar" nem "procriar").
     - Golpes, magias, itens e personalidades foram traduzidos e cabem em 9
@@ -294,6 +297,11 @@
 ================================================================================
  10. HISTÓRICO DE VERSÕES
 ================================================================================
+
+  v1.2 (31/12/2026)
+    - Nomes das famílias de monstros padronizados: Fera (havia "Bestas" e
+      "bestas") e Pássaro (havia "Aves"), com inicial maiúscula depois de
+      "família" (Demônio, Inseto, Planta).
 
   v1.1 (18/12/2026)
     - Nomes de golpes e magias revistos, tendo como guia a localização
